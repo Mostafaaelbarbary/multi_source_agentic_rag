@@ -1,0 +1,20 @@
+
+## 6. Put this in `requirements.txt`
+
+```txt
+langgraph
+langchain
+langchain-openai
+langchain-community
+pyspark
+unstructured
+pypdf
+pinecone
+psycopg2-binary
+sqlalchemy
+ragas
+langsmith
+arize-phoenix
+fastapi
+uvicorn
+python-dotenv

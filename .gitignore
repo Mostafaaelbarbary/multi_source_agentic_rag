@@ -1,0 +1,15 @@
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+*.log
+data/
+*.csv
+*.pdf
+*.json
