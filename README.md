@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Multi-Source Agentic RAG
 
 A production-style Agentic RAG system that can ingest large numbers of mixed-format documents, store semantic and structured data separately, and answer questions with citations.
@@ -55,3 +56,6 @@ multi-source-agentic-rag/
 ├── docker/
 ├── requirements.txt
 └── README.md
+=======
+# multi_source_agentic_rag
+>>>>>>> 5b47add2d5d1f9967ce71e8310c8e817c1dc2c75
